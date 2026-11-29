@@ -22,7 +22,6 @@ def get_size_and_value(items):
     value = [items[item][2] for item in items]
     # print(size)
     # print(value)
-    s=[]
     return size, value
 
 def get_memtable(items, v=7):
@@ -46,13 +45,13 @@ def get_memtable(items, v=7):
 
 def get_selected_items(items, v=7):
     V, size, value = get_memtable(items, v)
-    for i in V:
-        print(*i)
+    # for i in V:
+    #     print(*i)
     n = len(value)-1
     a=v
     items_list = []
     res = V[n][a]
-    values=[]
+
 
     for i in range(n, 0, -1):
         if res <=0:
@@ -94,7 +93,7 @@ def inventory_return():
     print('Очков выживания:', scores)
 
 
-
+inventory_return()
 objects = [[3, 25], [2, 15], [2, 15], [2, 20], [1, 15], [3, 20], [1, 25], [1, 15], [1, 10], [2, 20], [2, 20]]
 #-205 -> -185 -> -92.5 -> 87.5
 #5-7
