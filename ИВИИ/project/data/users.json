@@ -1,0 +1,60 @@
+{
+  "users": {
+    "338501306": {
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "warnings": 3,
+      "banned": false,
+      "banned_at": null,
+      "total_deletions": 24,
+      "total_warnings": 3,
+      "total_bans": 4,
+      "total_unbans": 4,
+      "created_at": "2026-12-23T13:42:53+00:00",
+      "updated_at": "2026-12-28T18:17:32+00:00"
+    },
+    "1142143083": {
+      "user_id": 1142143083,
+      "username": "loneNinjaX",
+      "display_name": "Сергун 𝕃𝕠н𝕖",
+      "warnings": 2,
+      "banned": false,
+      "banned_at": null,
+      "total_deletions": 4,
+      "total_warnings": 3,
+      "total_bans": 1,
+      "total_unbans": 1,
+      "created_at": "2026-12-23T14:36:00+00:00",
+      "updated_at": "2026-12-23T14:39:54+00:00"
+    },
+    "1968218191": {
+      "user_id": 1968218191,
+      "username": "vitekflex",
+      "display_name": "Victor",
+      "warnings": 1,
+      "banned": false,
+      "banned_at": null,
+      "total_deletions": 3,
+      "total_warnings": 1,
+      "total_bans": 0,
+      "total_unbans": 0,
+      "created_at": "2026-12-23T17:28:10+00:00",
+      "updated_at": "2026-12-28T18:05:20+00:00"
+    },
+    "1758586636": {
+      "user_id": 1758586636,
+      "username": "noUnlikely",
+      "display_name": "-👀-",
+      "warnings": 1,
+      "banned": false,
+      "banned_at": null,
+      "total_deletions": 1,
+      "total_warnings": 1,
+      "total_bans": 0,
+      "total_unbans": 0,
+      "created_at": "2026-12-28T18:04:18+00:00",
+      "updated_at": "2026-12-28T18:04:18+00:00"
+    }
+  }
+}

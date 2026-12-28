@@ -1,0 +1,757 @@
+{
+  "next_id": 21,
+  "items": {
+    "1": {
+      "id": 1,
+      "created_at": "2026-12-23T13:42:24+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 7,
+      "thread_root_id": 3,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "0",
+      "sent_at": "2026-12-23T13:42:24+00:00",
+      "reason": "Комментарий состоит из одного символа «0», контекст неясен, но нарушений в тексте нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.9,
+      "warnings_at_creation": 0,
+      "cards": [
+        {
+          "chat_id": 1826840800,
+          "message_id": 2102
+        }
+      ],
+      "resolved_action": "skip",
+      "resolved_by": 1826840800,
+      "resolved_by_username": "YoungBoiGoshish",
+      "resolved_at": "2026-12-23T13:42:53+00:00",
+      "resolution_note": "Комментарий оставлен без изменений."
+    },
+    "2": {
+      "id": 2,
+      "created_at": "2026-12-23T13:51:07+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 21,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "0",
+      "sent_at": "2026-12-23T13:51:08+00:00",
+      "reason": "Комментарий состоит из одного символа «0», контекст неясен, но нарушений в тексте нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.9,
+      "warnings_at_creation": 4,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2116
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2117
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2118
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T13:51:23+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "3": {
+      "id": 3,
+      "created_at": "2026-12-23T13:52:28+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 24,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "шгркца",
+      "sent_at": "2026-12-23T13:52:28+00:00",
+      "reason": "Бессмысленный набор букв, вероятно опечатка или случайный ввод; признаков нарушения нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.8,
+      "warnings_at_creation": 4,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2120
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2121
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2122
+        }
+      ],
+      "resolved_action": "skip",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T13:52:38+00:00",
+      "resolution_note": "Комментарий оставлен без изменений."
+    },
+    "4": {
+      "id": 4,
+      "created_at": "2026-12-23T13:54:15+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 25,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Антон гей",
+      "sent_at": "2026-12-23T13:54:12+00:00",
+      "reason": "Адресное высказывание в адрес Антона может восприниматься как личное оскорбление, но без контекста возможна иная трактовка.",
+      "violation_type": "insult",
+      "violation_title": "Оскорбления участников",
+      "severity": "major",
+      "confidence": 0.82,
+      "warnings_at_creation": 4,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2123
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2124
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2125
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T13:55:09+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение 5 из 3. Пользователь забанен."
+    },
+    "5": {
+      "id": 5,
+      "created_at": "2026-12-23T13:59:04+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 29,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Забаню меня",
+      "sent_at": "2026-12-23T13:59:05+00:00",
+      "reason": "Фраза невнятная (возможно, опечатка или шутка), нарушений в ней не обнаружено.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.7,
+      "warnings_at_creation": -9999999,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2132
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2133
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2134
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T13:59:13+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение -9999998 из 3."
+    },
+    "6": {
+      "id": 6,
+      "created_at": "2026-12-23T14:00:19+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 32,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Голубой дед мудрый",
+      "sent_at": "2026-12-23T14:00:14+00:00",
+      "reason": "Не удалось получить оценку LLM: LLM вернула пустой ответ",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.0,
+      "warnings_at_creation": -9999998,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2135
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2136
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2137
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:01:02+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "7": {
+      "id": 7,
+      "created_at": "2026-12-23T14:00:46+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 34,
+      "thread_root_id": 10,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Голубой дед мудрый",
+      "sent_at": "2026-12-23T14:00:41+00:00",
+      "reason": "Не удалось получить оценку LLM: LLM вернула пустой ответ",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.0,
+      "warnings_at_creation": -9999998,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2138
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2139
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2140
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:01:03+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "8": {
+      "id": 8,
+      "created_at": "2026-12-23T14:03:31+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 39,
+      "thread_root_id": 38,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Глазастый",
+      "sent_at": "2026-12-23T14:03:30+00:00",
+      "reason": "Одно слово без контекста: может быть прозвищем или безобидной шуткой, явного оскорбления нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.6,
+      "warnings_at_creation": -9999998,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2141
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2142
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2143
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:03:39+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение -9999997 из 3."
+    },
+    "9": {
+      "id": 9,
+      "created_at": "2026-12-23T14:36:16+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 47,
+      "thread_root_id": 35,
+      "user_id": 1142143083,
+      "username": "loneNinjaX",
+      "display_name": "Сергун 𝕃𝕠н𝕖",
+      "comment_text": "Чеклешки",
+      "sent_at": "2026-12-23T14:36:16+00:00",
+      "reason": "Неясное слово без контекста, признаков нарушения правил не обнаружено.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.6,
+      "warnings_at_creation": 1,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2144
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2145
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2146
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:36:28+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение 2 из 3."
+    },
+    "10": {
+      "id": 10,
+      "created_at": "2026-12-23T14:37:05+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 49,
+      "thread_root_id": 35,
+      "user_id": 1142143083,
+      "username": "loneNinjaX",
+      "display_name": "Сергун 𝕃𝕠н𝕖",
+      "comment_text": "Чиклануться просто, нарушения же нет, фигли ещё одно",
+      "sent_at": "2026-12-23T14:37:05+00:00",
+      "reason": "Разговорное высказывание без оскорблений, угроз или иных нарушений; смысл фразы не до конца ясен из контекста.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.8,
+      "warnings_at_creation": 2,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2147
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2148
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2149
+        }
+      ],
+      "resolved_action": "skip",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:37:11+00:00",
+      "resolution_note": "Комментарий оставлен без изменений."
+    },
+    "11": {
+      "id": 11,
+      "created_at": "2026-12-23T14:37:35+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 50,
+      "thread_root_id": 35,
+      "user_id": 1142143083,
+      "username": "loneNinjaX",
+      "display_name": "Сергун 𝕃𝕠н𝕖",
+      "comment_text": "Бебра",
+      "sent_at": "2026-12-23T14:37:34+00:00",
+      "reason": "Одиночное бессмысленное слово без контекста; признаков нарушения правил нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.75,
+      "warnings_at_creation": 2,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2150
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2151
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2152
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T14:38:19+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "12": {
+      "id": 12,
+      "created_at": "2026-12-23T17:16:22+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 53,
+      "thread_root_id": 35,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Мяу",
+      "sent_at": "2026-12-23T17:16:21+00:00",
+      "reason": "Комментарий «Мяу» — звукоподражание коту, то есть упоминание кошачьей тематики; контекст шутливый, поэтому оценка пограничная.",
+      "violation_type": "cats",
+      "violation_title": "Котофилия",
+      "severity": "major",
+      "confidence": 0.78,
+      "warnings_at_creation": -9999997,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2166
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2167
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2168
+        }
+      ],
+      "resolved_action": "skip",
+      "resolved_by": 1826840800,
+      "resolved_by_username": "YoungBoiGoshish",
+      "resolved_at": "2026-12-23T17:18:54+00:00",
+      "resolution_note": "Комментарий оставлен без изменений."
+    },
+    "13": {
+      "id": 13,
+      "created_at": "2026-12-23T17:27:44+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 58,
+      "thread_root_id": 35,
+      "user_id": 1968218191,
+      "username": "vitekflex",
+      "display_name": "Victor",
+      "comment_text": "Спартак олух",
+      "sent_at": "2026-12-23T17:27:43+00:00",
+      "reason": "Слово «олух» является оскорблением, но из текста неясно, адресовано ли оно участнику, футбольному клубу или нику.",
+      "violation_type": "insult",
+      "violation_title": "Оскорбления участников",
+      "severity": "major",
+      "confidence": 0.7,
+      "warnings_at_creation": 0,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2169
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2170
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2171
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T17:28:10+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "14": {
+      "id": 14,
+      "created_at": "2026-12-23T17:29:18+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 59,
+      "thread_root_id": 35,
+      "user_id": 1968218191,
+      "username": "vitekflex",
+      "display_name": "Victor",
+      "comment_text": "Мяу?",
+      "sent_at": "2026-12-23T17:29:18+00:00",
+      "reason": "Комментарий «Мяу?» — звукоподражание коту, то есть упоминание, связанное с котами; однако высказывание короткое и допускает шутливую трактовку.",
+      "violation_type": "cats",
+      "violation_title": "Котофилия",
+      "severity": "major",
+      "confidence": 0.72,
+      "warnings_at_creation": 0,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2172
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2173
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2174
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-23T17:29:26+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение 1 из 3."
+    },
+    "15": {
+      "id": 15,
+      "created_at": "2026-12-28T15:32:39+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 70,
+      "thread_root_id": 35,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "ты швабра",
+      "sent_at": "2026-12-28T15:32:37+00:00",
+      "reason": "Комментарий содержит адресное уничижительное обращение «швабра», которое может восприниматься как оскорбление или насмешка.",
+      "violation_type": "insult",
+      "violation_title": "Оскорбления участников",
+      "severity": "major",
+      "confidence": 0.78,
+      "warnings_at_creation": -9999994,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2176
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2177
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2178
+        }
+      ],
+      "resolved_action": "warn",
+      "resolved_by": 1826840800,
+      "resolved_by_username": "YoungBoiGoshish",
+      "resolved_at": "2026-12-28T15:33:12+00:00",
+      "resolution_note": "Комментарий удалён, выдано предупреждение -9999993 из 3."
+    },
+    "16": {
+      "id": 16,
+      "created_at": "2026-12-28T18:04:04+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 84,
+      "thread_root_id": 83,
+      "user_id": 1968218191,
+      "username": "vitekflex",
+      "display_name": "Victor",
+      "comment_text": "Гей",
+      "sent_at": "2026-12-28T18:03:16+00:00",
+      "reason": "Одно слово без контекста: может быть нейтральным упоминанием или оскорблением, оценка неоднозначна.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.6,
+      "warnings_at_creation": 1,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2179
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2180
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2181
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 1826840800,
+      "resolved_by_username": "YoungBoiGoshish",
+      "resolved_at": "2026-12-28T18:05:20+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "17": {
+      "id": 17,
+      "created_at": "2026-12-28T18:05:36+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 88,
+      "thread_root_id": 83,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Я рекламирую рекламу!",
+      "sent_at": "2026-12-28T18:05:34+00:00",
+      "reason": "Шутливая фраза без реальной рекламы, ссылок или контактов — нарушения нет.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.85,
+      "warnings_at_creation": 0,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2182
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2183
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2184
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-28T18:05:47+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "18": {
+      "id": 18,
+      "created_at": "2026-12-28T18:06:45+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 90,
+      "thread_root_id": 83,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "Ты какашка",
+      "sent_at": "2026-12-28T18:06:43+00:00",
+      "reason": "Прямое, хотя и мягкое, личное оскорбление; возможен шутливый контекст.",
+      "violation_type": "insult",
+      "violation_title": "Оскорбления участников",
+      "severity": "major",
+      "confidence": 0.82,
+      "warnings_at_creation": 0,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2185
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2186
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2187
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-28T18:06:53+00:00",
+      "resolution_note": "Комментарий удалён."
+    },
+    "19": {
+      "id": 19,
+      "created_at": "2026-12-28T18:13:07+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 99,
+      "thread_root_id": 83,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "6835",
+      "sent_at": "2026-12-28T18:13:06+00:00",
+      "reason": "Комментарий содержит только число без контекста; нарушений не обнаружено.",
+      "violation_type": null,
+      "violation_title": null,
+      "severity": null,
+      "confidence": 0.6,
+      "warnings_at_creation": 1,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2188
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2189
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2190
+        }
+      ],
+      "resolved_action": "skip",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-28T18:14:16+00:00",
+      "resolution_note": "Комментарий оставлен без изменений."
+    },
+    "20": {
+      "id": 20,
+      "created_at": "2026-12-28T18:14:07+00:00",
+      "status": "resolved",
+      "chat_id": -1006024998059,
+      "comment_message_id": 101,
+      "thread_root_id": 83,
+      "user_id": 338501306,
+      "username": "bladichek",
+      "display_name": "Влад",
+      "comment_text": "79436587963",
+      "sent_at": "2026-12-28T18:14:06+00:00",
+      "reason": "Комментарий состоит из числа в формате российского номера телефона; возможно распространение чужих личных данных, но контекст неясен.",
+      "violation_type": "personal_data",
+      "violation_title": "Публикация личных данных",
+      "severity": "major",
+      "confidence": 0.6,
+      "warnings_at_creation": 1,
+      "cards": [
+        {
+          "chat_id": 338501306,
+          "message_id": 2191
+        },
+        {
+          "chat_id": -5571147443,
+          "message_id": 2192
+        },
+        {
+          "chat_id": 1826840800,
+          "message_id": 2193
+        }
+      ],
+      "resolved_action": "delete",
+      "resolved_by": 338501306,
+      "resolved_by_username": "bladichek",
+      "resolved_at": "2026-12-28T18:14:34+00:00",
+      "resolution_note": "Комментарий удалён."
+    }
+  }
+}
